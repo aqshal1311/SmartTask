@@ -1,12 +1,13 @@
 {
   "expo": {
-    "name": "smart-task-app",
+    "name": "Smart Task Management",
+    "description": "Professional task & workflow management application for enterprises",
     "slug": "smart-task-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/logoKantor.jpg",
     "scheme": "smarttaskapp",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
@@ -19,11 +20,12 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ahalief.smarttaskapp"
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/logoKantor.jpg"
     },
     "plugins": [
       "expo-router",
@@ -43,6 +45,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "7b50f04d-03f6-4c69-a5a4-0db723bdfc57"
+      }
+    },
+    "owner": "ahalief"
   }
 }
